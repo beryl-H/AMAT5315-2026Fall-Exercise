@@ -1,0 +1,1551 @@
+{
+  "grid": 18,
+  "seed_units": -158757846,
+  "upper_bound_units": -158757846,
+  "lower_bound_units": -158757846,
+  "gap_units": 0,
+  "cubic_symmetry": true,
+  "ti_orbits": 219,
+  "total_placements": 192474829776460,
+  "orbit_weighted_evaluated": 2192577690,
+  "orbit_weighted_pruned": 192472637198770,
+  "direct_evaluations": 205610850,
+  "orbits": [
+    {
+      "ti": 1,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 3,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 4,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 5,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 6,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 7,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 8,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 9,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 19,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 20,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 21,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 22,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 23,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 24,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 25,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 26,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 27,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 38,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 39,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 40,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 41,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 42,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 43,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 44,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 45,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 57,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 58,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 59,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 60,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 61,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 62,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 63,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 76,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 77,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 78,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 79,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 80,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 81,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 95,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 96,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 97,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 98,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 99,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 114,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 115,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 116,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 117,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 133,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 134,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 135,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 152,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 153,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 171,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 343,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 344,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 345,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 346,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 347,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 348,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 349,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 350,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 351,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 362,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 363,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 364,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 365,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 366,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 367,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 368,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 369,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 381,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 382,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 383,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 384,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 385,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 386,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 387,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 400,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 401,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 402,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 403,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 404,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 405,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 419,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 420,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 421,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 422,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 423,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 438,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 439,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 440,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 441,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 457,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 458,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 459,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 476,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 477,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 495,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 686,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 687,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 688,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 689,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 690,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 691,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 692,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 693,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 705,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 706,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 707,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 708,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 709,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 710,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 711,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 724,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 725,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 726,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 727,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 728,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 729,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 743,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 744,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 745,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 746,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 747,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 762,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 763,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 764,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 765,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 781,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 782,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 783,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 800,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 801,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 819,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1029,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1030,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1031,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1032,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1033,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1034,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1035,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1048,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1049,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1050,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1051,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1052,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1053,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1067,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1068,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1069,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1070,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1071,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1086,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1087,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1088,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1089,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1105,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1106,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1107,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1124,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1125,
+      "multiplicity": 24,
+      "evaluated": 6,
+      "pruned": 33008888654,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1143,
+      "multiplicity": 6,
+      "evaluated": 586,
+      "pruned": 33008888074,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1372,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1373,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1374,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1375,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1376,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1377,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1391,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1392,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1393,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1394,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1395,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1410,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1411,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1412,
+      "multiplicity": 48,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1413,
+      "multiplicity": 24,
+      "evaluated": 35,
+      "pruned": 33008888625,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1429,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1430,
+      "multiplicity": 48,
+      "evaluated": 1138,
+      "pruned": 33008887522,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1431,
+      "multiplicity": 24,
+      "evaluated": 5772,
+      "pruned": 33008882888,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1448,
+      "multiplicity": 24,
+      "evaluated": 26177,
+      "pruned": 33008862483,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1449,
+      "multiplicity": 24,
+      "evaluated": 55400,
+      "pruned": 33008833260,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1467,
+      "multiplicity": 6,
+      "evaluated": 102140,
+      "pruned": 33008786520,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1715,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1716,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1717,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1718,
+      "multiplicity": 24,
+      "evaluated": 3,
+      "pruned": 33008888657,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1719,
+      "multiplicity": 12,
+      "evaluated": 281,
+      "pruned": 33008888379,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1734,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1735,
+      "multiplicity": 48,
+      "evaluated": 2,
+      "pruned": 33008888658,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1736,
+      "multiplicity": 48,
+      "evaluated": 5401,
+      "pruned": 33008883259,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1737,
+      "multiplicity": 24,
+      "evaluated": 19665,
+      "pruned": 33008868995,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1753,
+      "multiplicity": 24,
+      "evaluated": 14217,
+      "pruned": 33008874443,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1754,
+      "multiplicity": 48,
+      "evaluated": 146828,
+      "pruned": 33008741832,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1755,
+      "multiplicity": 24,
+      "evaluated": 282641,
+      "pruned": 33008606019,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1772,
+      "multiplicity": 24,
+      "evaluated": 645517,
+      "pruned": 33008243143,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1773,
+      "multiplicity": 24,
+      "evaluated": 968985,
+      "pruned": 33007919675,
+      "best_after": -158757846
+    },
+    {
+      "ti": 1791,
+      "multiplicity": 6,
+      "evaluated": 1373744,
+      "pruned": 33007514916,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2058,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 33008888660,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2059,
+      "multiplicity": 24,
+      "evaluated": 19203,
+      "pruned": 33008869457,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2060,
+      "multiplicity": 24,
+      "evaluated": 230434,
+      "pruned": 33008658226,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2061,
+      "multiplicity": 12,
+      "evaluated": 449825,
+      "pruned": 33008438835,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2077,
+      "multiplicity": 24,
+      "evaluated": 406451,
+      "pruned": 33008482209,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2078,
+      "multiplicity": 48,
+      "evaluated": 1521620,
+      "pruned": 33007367040,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2079,
+      "multiplicity": 24,
+      "evaluated": 2211230,
+      "pruned": 33006677430,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2096,
+      "multiplicity": 24,
+      "evaluated": 3817031,
+      "pruned": 33005071629,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2097,
+      "multiplicity": 24,
+      "evaluated": 5062977,
+      "pruned": 33003825683,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2115,
+      "multiplicity": 6,
+      "evaluated": 6580453,
+      "pruned": 33002308207,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2401,
+      "multiplicity": 8,
+      "evaluated": 2368205,
+      "pruned": 33006520455,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2402,
+      "multiplicity": 24,
+      "evaluated": 5680850,
+      "pruned": 33003207810,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2403,
+      "multiplicity": 12,
+      "evaluated": 7479517,
+      "pruned": 33001409143,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2420,
+      "multiplicity": 24,
+      "evaluated": 11701739,
+      "pruned": 32997186921,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2421,
+      "multiplicity": 24,
+      "evaluated": 14793392,
+      "pruned": 32994095268,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2439,
+      "multiplicity": 6,
+      "evaluated": 18412755,
+      "pruned": 32990475905,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2744,
+      "multiplicity": 8,
+      "evaluated": 22081592,
+      "pruned": 32986807068,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2745,
+      "multiplicity": 12,
+      "evaluated": 27013510,
+      "pruned": 32981875150,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2763,
+      "multiplicity": 6,
+      "evaluated": 32742250,
+      "pruned": 32976146410,
+      "best_after": -158757846
+    },
+    {
+      "ti": 3087,
+      "multiplicity": 1,
+      "evaluated": 39389278,
+      "pruned": 32969499382,
+      "best_after": -158757846
+    }
+  ],
+  "solver_seconds": 1.417659937,
+  "peak_rss_kib": 59892,
+  "input_sha256": "21219dd9c4ef6103444c263b32b0d491dd5612e232f31eb99a2ce7981c94cfb1"
+}

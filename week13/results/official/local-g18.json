@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "passed": true,
+  "grid": 18,
+  "energy_units": -158757846,
+  "certified_optimal": false,
+  "summary": "Feasible candidate with verified energy."
+}

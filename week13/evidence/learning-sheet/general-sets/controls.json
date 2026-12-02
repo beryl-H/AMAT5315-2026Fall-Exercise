@@ -1,0 +1,222 @@
+{
+  "small_grids": [
+    {
+      "grid": 2,
+      "ti": 1,
+      "multiplicity": 3,
+      "minimum": -122190463,
+      "triples": 20,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 2,
+      "ti": 3,
+      "multiplicity": 3,
+      "minimum": -146277187,
+      "triples": 20,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 2,
+      "ti": 7,
+      "multiplicity": 1,
+      "minimum": -158757846,
+      "triples": 20,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 1,
+      "multiplicity": 6,
+      "minimum": -79099714,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 2,
+      "multiplicity": 3,
+      "minimum": -122190463,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 5,
+      "multiplicity": 12,
+      "minimum": -111230583,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 6,
+      "multiplicity": 12,
+      "minimum": -134063821,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 10,
+      "multiplicity": 3,
+      "minimum": -146277187,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 21,
+      "multiplicity": 8,
+      "minimum": -125906902,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 22,
+      "multiplicity": 12,
+      "minimum": -141441481,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 26,
+      "multiplicity": 6,
+      "minimum": -153888817,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    },
+    {
+      "grid": 4,
+      "ti": 42,
+      "multiplicity": 1,
+      "minimum": -158757846,
+      "triples": 37820,
+      "strict_and_plus_one": true
+    }
+  ],
+  "large": {
+    "grid18_classes": 219,
+    "placement_count": 192474829776460,
+    "demo_ti": 2763,
+    "example_pair_domain": 361,
+    "min_of_displayed_pair_domain": -157662111,
+    "threshold_path": [
+      {
+        "threshold": -158246858,
+        "lower": -158757846,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158642226,
+        "lower": -158642226,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158584416,
+        "lower": -158584416,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158555511,
+        "lower": -158555511,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158541059,
+        "lower": -158541059,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158533833,
+        "lower": -158533833,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158530220,
+        "lower": -158530220,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158528413,
+        "lower": -158528413,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158527510,
+        "lower": -158527510,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158527058,
+        "lower": -158527058,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526832,
+        "lower": -158526832,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526719,
+        "lower": -158526719,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526663,
+        "lower": -158526663,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526635,
+        "lower": -158526635,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526621,
+        "lower": -158526621,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526614,
+        "lower": -158526614,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526610,
+        "lower": -158526610,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526608,
+        "lower": -158526608,
+        "upper": -158526607
+      },
+      {
+        "threshold": -158526607,
+        "lower": -158526607,
+        "upper": -158526607
+      }
+    ],
+    "selected_ti_minimum": -158526607,
+    "strictly_below_class_min": null,
+    "class_min_plus_one_witness": {
+      "oxygen": [
+        2601,
+        2754,
+        5679
+      ],
+      "energy_units": -158526607
+    },
+    "centre_U_plus_one_witness": {
+      "oxygen": [
+        171,
+        2925,
+        3078
+      ],
+      "energy_units": -158757846
+    }
+  }
+}

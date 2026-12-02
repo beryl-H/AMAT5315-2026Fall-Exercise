@@ -1,0 +1,20 @@
+{
+  "grid": 6,
+  "energy_units": -158757846,
+  "sites": {
+    "Sr": [
+      0
+    ],
+    "Ti": [
+      129
+    ],
+    "O": [
+      21,
+      111,
+      126
+    ]
+  },
+  "enumerated": 346271260,
+  "elapsed_seconds": 0.0492086,
+  "peak_rss_kib": 16444
+}

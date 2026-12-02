@@ -1,0 +1,81 @@
+{
+  "grid": 4,
+  "seed_units": -158757846,
+  "upper_bound_units": -158757846,
+  "lower_bound_units": -158757846,
+  "gap_units": 0,
+  "cubic_symmetry": true,
+  "ti_orbits": 9,
+  "total_placements": 2382660,
+  "orbit_weighted_evaluated": 109,
+  "orbit_weighted_pruned": 2382551,
+  "direct_evaluations": 104,
+  "orbits": [
+    {
+      "ti": 1,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 5,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 6,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 10,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 21,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 22,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 37820,
+      "best_after": -158757846
+    },
+    {
+      "ti": 26,
+      "multiplicity": 6,
+      "evaluated": 1,
+      "pruned": 37819,
+      "best_after": -158757846
+    },
+    {
+      "ti": 42,
+      "multiplicity": 1,
+      "evaluated": 103,
+      "pruned": 37717,
+      "best_after": -158757846
+    }
+  ],
+  "solver_seconds": 0.0012923200000000037,
+  "peak_rss_kib": 46416,
+  "input_sha256": "ddd56f768c10fe62c1e6371c91501f8083f6ae6ab22b833110564745684eca0e"
+}

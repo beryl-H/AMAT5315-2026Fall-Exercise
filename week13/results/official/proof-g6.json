@@ -1,0 +1,151 @@
+{
+  "grid": 6,
+  "seed_units": -158757846,
+  "upper_bound_units": -158757846,
+  "lower_bound_units": -158757846,
+  "gap_units": 0,
+  "cubic_symmetry": true,
+  "ti_orbits": 19,
+  "total_placements": 346271260,
+  "orbit_weighted_evaluated": 4266,
+  "orbit_weighted_pruned": 346266994,
+  "direct_evaluations": 1996,
+  "orbits": [
+    {
+      "ti": 1,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 2,
+      "multiplicity": 6,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 3,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 7,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 8,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 9,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 14,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 15,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 21,
+      "multiplicity": 3,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 43,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 44,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 45,
+      "multiplicity": 12,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 50,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 51,
+      "multiplicity": 24,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 57,
+      "multiplicity": 6,
+      "evaluated": 1,
+      "pruned": 1610563,
+      "best_after": -158757846
+    },
+    {
+      "ti": 86,
+      "multiplicity": 8,
+      "evaluated": 0,
+      "pruned": 1610564,
+      "best_after": -158757846
+    },
+    {
+      "ti": 87,
+      "multiplicity": 12,
+      "evaluated": 25,
+      "pruned": 1610539,
+      "best_after": -158757846
+    },
+    {
+      "ti": 93,
+      "multiplicity": 6,
+      "evaluated": 398,
+      "pruned": 1610166,
+      "best_after": -158757846
+    },
+    {
+      "ti": 129,
+      "multiplicity": 1,
+      "evaluated": 1572,
+      "pruned": 1608992,
+      "best_after": -158757846
+    }
+  ],
+  "solver_seconds": 0.010227038,
+  "peak_rss_kib": 49896,
+  "input_sha256": "638158d3137affc8d94d66c3ef8246af191e830a171bad74aecd38386cd846ec"
+}

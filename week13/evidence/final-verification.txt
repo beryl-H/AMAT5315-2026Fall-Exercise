@@ -1,0 +1,29 @@
+Week 13 Challenge 5 verification
+Course reference and grid-18 challenge rechecked online. Both returned PASS.
+Commands and inputs are documented in README.md and RECORDS.md.
+
+$ node --test test_search.cjs
+PASS 2 tests. Bounded search agrees with exhaustive triples and improves the starting placement on an asymmetric grid.
+
+$ python3 replay.py replay-c5
+Six solver outputs and all per-orbit proof counts match the archived results.
+C++ exhaustive baselines: g=6 enumerated 346271260 placements and g=8 enumerated 11231074820 placements. Both found -158757846 micro-eV.
+
+$ python3 verify.py --results replay-c5
+PASS grid  2  U=L=-158757846 micro-eV  3 Ti orbits  1 final comparisons
+PASS grid  4  U=L=-158757846 micro-eV  9 Ti orbits  13 final comparisons
+PASS grid  6  U=L=-158757846 micro-eV  19 Ti orbits  77 final comparisons
+PASS grid  8  U=L=-158757846 micro-eV  34 Ti orbits  703 final comparisons
+PASS grid 16  U=L=-158757846 micro-eV  164 Ti orbits  1006852 final comparisons
+PASS grid 18  U=L=-158757846 micro-eV  219 Ti orbits  3476321 final comparisons
+PASS negative control: feasible E=-158325190 rejected; verified counterexample E=-158526607
+PASS negative control: energy rejected
+PASS negative control: collision rejected
+
+$ python3 evidence/learning-sheet/general-sets/prove.py --output proof-g18-replayed.json
+PASS reproduced all 219 class records. 141 closed at the root, 60 with conditional bounds and 18 with set intersections.
+17727 intersections. Coverage: 192474829776460 legal placements.
+
+$ python3 evidence/learning-sheet/general-sets/controls.py proof-g18-replayed.json controls-replayed.json
+PASS exact match to the saved control output. All 12 small-grid Ti classes agree with brute force at both boundary thresholds.
+The two worked lists match direct energy-table checks. The off-centre class minimum is -158526607 micro-eV.

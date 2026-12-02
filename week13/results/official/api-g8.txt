@@ -1,0 +1,4 @@
+[C5 · CHALLENGE] PASS: Feasible candidate with verified energy.
+  grid: 8
+  energy_units: -158757846
+  certified_optimal: False

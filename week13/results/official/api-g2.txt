@@ -1,0 +1,5 @@
+[C5 · REFERENCE] PASS: Reference optimum verified by exhaustive enumeration.
+  grid: 2
+  energy_units: -158757846
+  certified_optimal: True
+  optimum_units: -158757846

@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "passed": true,
+  "grid": 2,
+  "energy_units": -158757846,
+  "certified_optimal": true,
+  "summary": "Reference optimum verified by exhaustive enumeration.",
+  "optimum_units": -158757846
+}

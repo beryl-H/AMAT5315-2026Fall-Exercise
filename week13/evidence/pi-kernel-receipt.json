@@ -1,0 +1,13 @@
+{
+  "pi_version": "0.87.1",
+  "model": "MiniMax-M3.1-Flash",
+  "stop_reason": "stop",
+  "exit": 0,
+  "generated_sha256": "53b40277f2fa27eb805e8f2cb6a42e057bb575011b413a317e47ab530077e07c",
+  "prompt_sha256": "2db842dbb71b71c005f4424298d605f5307468552ccc05260fb2fc6d47541e60",
+  "usage_tokens": {
+    "input": 427,
+    "output": 6230,
+    "totalTokens": 6785
+  }
+}
